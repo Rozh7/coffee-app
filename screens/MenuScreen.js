@@ -1,3 +1,4 @@
+import React from "react";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { MaterialIcons } from "@expo/vector-icons";
 import CoffeeMenuScreen from "./CoffeeMenuScreen";
@@ -24,16 +25,11 @@ export default function MenuScreen() {
           if (route.name === "Menu") iconName = "local-cafe";
           if (route.name === "Favorites") iconName = "favorite";
           if (route.name === "Contact Us") iconName = "chat";
-
           return <MaterialIcons name={iconName} size={size} color={color} />;
         },
       })}
     >
-      <Tab.Screen
-        initialRouteName="Menu"
-        name="Menu"
-        component={CoffeeMenuScreen}
-      />
+      <Tab.Screen name="Menu" component={CoffeeMenuScreen} />
       <Tab.Screen name="Favorites" component={FavoritesScreen} />
       <Tab.Screen name="Contact Us" component={ContactScreen} />
     </Tab.Navigator>
