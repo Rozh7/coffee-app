@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { View, Text, Image, Pressable } from "react-native";
 import CustomInput from "../components/CustomInput";
 import CustomButton from "../components/CustomButton";
@@ -6,7 +5,7 @@ import CustomButton from "../components/CustomButton";
 export default function LoginScreen({ navigation }) {
   return (
     <View
-      className="flex-1 justify-center items-center  bg-[#fdfaf7]"
+      className="flex-1 justify-center items-center bg-[#fdfaf7]"
       contentContainerStyle={{
         justifyContent: "center",
         alignItems: "center",
